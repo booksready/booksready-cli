@@ -1,0 +1,9 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"Amazon payout 90000000002 (2025-10-29, BI-20251029-1)",29 Oct 2025,Product sales - Amazon payout 90000000002,,,-29.99,,,,
+,,Sales tax or VAT charged to buyers - Amazon payout 90000000002,,,-5.70,,,,
+,,"Amazon selling fees (referral, refund admin, holdback) - Amazon payout 90000000002",,,4.50,,,,
+,,FBA fulfillment fees - Amazon payout 90000000002,,,3.10,,,,
+,,Digital services fee - Amazon payout 90000000002,,,0.14,,,,
+,,Reserve released from the previous settlement - Amazon payout 90000000002,,,-8.00,,,,
+,,Reserve held back by Amazon - Amazon payout 90000000002,,,10.00,,,,
+,,Deposit - Amazon payout 90000000002,,,25.95,,,,

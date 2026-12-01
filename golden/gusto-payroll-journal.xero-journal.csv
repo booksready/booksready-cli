@@ -1,0 +1,11 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+Gusto payroll 2026-03-13 Biweekly Payroll (BI-20260313-1),13 Mar 2026,Gross wages (Gross Earnings) - Gusto payroll 2026-03-13 Biweekly Payroll,,,2000.00,,,,
+,,Employer payroll taxes (expense) - Gusto payroll 2026-03-13 Biweekly Payroll,,,173.00,,,,
+,,Employee taxes withheld (owed to tax agencies) - Gusto payroll 2026-03-13 Biweekly Payroll,,,-463.00,,,,
+,,Employer payroll taxes owed - Gusto payroll 2026-03-13 Biweekly Payroll,,,-173.00,,,,
+,,Net pay paid to employees (Check Amount) - Gusto payroll 2026-03-13 Biweekly Payroll,,,-1537.00,,,,
+Gusto payroll 2026-03-13 Weekly Payroll (BI-20260313-2),13 Mar 2026,Gross wages (Gross Earnings) - Gusto payroll 2026-03-13 Weekly Payroll,,,1300.00,,,,
+,,Employer payroll taxes (expense) - Gusto payroll 2026-03-13 Weekly Payroll,,,115.25,,,,
+,,Employee taxes withheld (owed to tax agencies) - Gusto payroll 2026-03-13 Weekly Payroll,,,-251.95,,,,
+,,Employer payroll taxes owed - Gusto payroll 2026-03-13 Weekly Payroll,,,-115.25,,,,
+,,Net pay paid to employees (Check Amount) - Gusto payroll 2026-03-13 Weekly Payroll,,,-1048.05,,,,

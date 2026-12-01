@@ -1,0 +1,12 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+Shopify payout shopify-2023-10-12-CZK (BI-20231012-1),12 Oct 2023,Gross sales - Shopify payout shopify-2023-10-12-CZK,,,-500.00,,,,
+,,Fees - Shopify payout shopify-2023-10-12-CZK,,,20.25,,,,
+,,Deposit - Shopify payout shopify-2023-10-12-CZK,,,479.75,,,,
+"Shopify activity not yet paid out (2023-10-31, BI-20231031-1)",31 Oct 2023,Gross sales - Shopify activity not yet paid out,,,-2636.49,,,,
+,,Fees - Shopify activity not yet paid out,,,107.33,,,,
+,,Kept in Shopify balance - Shopify activity not yet paid out,,,2529.16,,,,
+Shopify payout shopify-2023-11-01-CZK (BI-20231101-1),01 Nov 2023,Gross sales - Shopify payout shopify-2023-11-01-CZK,,,-1000.00,,,,
+,,Refunds - Shopify payout shopify-2023-11-01-CZK,,,738.51,,,,
+,,Fees - Shopify payout shopify-2023-11-01-CZK,,,40.50,,,,
+,,Adjustments - Shopify payout shopify-2023-11-01-CZK,,,12.00,,,,
+,,Deposit - Shopify payout shopify-2023-11-01-CZK,,,208.99,,,,

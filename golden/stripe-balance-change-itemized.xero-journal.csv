@@ -1,0 +1,5 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"Stripe activity 2025-01 (2025-01-31, BI-20250131-1)",31 Jan 2025,Gross sales - Stripe activity 2025-01,,,-2512.00,,,,
+,,Refunds - Stripe activity 2025-01,,,-14.23,,,,
+,,Fees - Stripe activity 2025-01,,,73.95,,,,
+,,Kept in Stripe balance - Stripe activity 2025-01,,,2452.28,,,,

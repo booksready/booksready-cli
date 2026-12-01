@@ -1,0 +1,4 @@
+﻿Date,Value date,Amount,Currency,Debit/Credit,Counterparty,Counterparty account,Description,Reference,Balance
+2026-03-10,2026-03-10,250.00,CHF,Credit,Muster Bakery GmbH,CH9300762011623852957,Invoice 2026-031,INV-2026-031,
+2026-03-10,2026-03-10,-80.40,CHF,Debit,Office Paper AG,,Order 5521,CH-20260310-0002,
+2026-03-10,2026-03-10,-19.90,CHF,Debit,,,Account fee March,CH-20260310-0003,

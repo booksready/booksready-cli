@@ -1,0 +1,9 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"Stripe payout po_7X2TestPayoutA0001 (2025-02-04, BI-20250204-1)",04 Feb 2025,Gross sales - Stripe payout po_7X2TestPayoutA0001,,,-151.99,,,,
+,,Refunds - Stripe payout po_7X2TestPayoutA0001,,,10.00,,,,
+,,Fees - Stripe payout po_7X2TestPayoutA0001,,,5.51,,,,
+,,Deposit - Stripe payout po_7X2TestPayoutA0001,,,136.48,,,,
+"Stripe payout po_7X2TestPayoutB0002 (2025-02-06, BI-20250206-1)",06 Feb 2025,Gross sales - Stripe payout po_7X2TestPayoutB0002,,,-300.00,,,,
+,,Refunds - Stripe payout po_7X2TestPayoutB0002,,,30.00,,,,
+,,Fees - Stripe payout po_7X2TestPayoutB0002,,,24.00,,,,
+,,Deposit - Stripe payout po_7X2TestPayoutB0002,,,246.00,,,,

@@ -1,0 +1,11 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"Square payout DEPSQ0 (2024-08-23, BI-20240823-1)",23 Aug 2024,Gross sales - Square payout DEPSQ0,,,-1234.56,,,,
+,,Fees - Square payout DEPSQ0,,,32.72,,,,
+,,Deposit - Square payout DEPSQ0,,,1201.84,,,,
+"Square activity not yet paid out (2024-08-24, BI-20240824-1)",24 Aug 2024,Gross sales - Square activity not yet paid out,,,-20.00,,,,
+,,Fees - Square activity not yet paid out,,,0.53,,,,
+,,Kept in Square balance - Square activity not yet paid out,,,19.47,,,,
+"Square payout DEPSQ1 (2024-08-24, BI-20240824-2)",24 Aug 2024,Gross sales - Square payout DEPSQ1,,,-30.00,,,,
+,,Refunds - Square payout DEPSQ1,,,35.00,,,,
+,,Fees - Square payout DEPSQ1,,,0.80,,,,
+,,Deposit - Square payout DEPSQ1,,,-5.80,,,,

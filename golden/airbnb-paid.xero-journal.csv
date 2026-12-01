@@ -1,0 +1,9 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"Airbnb payout G-TESTPAYOUT1 (2025-10-17, BI-20251017-1)",17 Oct 2025,Gross sales - Airbnb payout G-TESTPAYOUT1,,,-3212.48,,,,
+,,Refunds - Airbnb payout G-TESTPAYOUT1,,,649.00,,,,
+,,Fees - Airbnb payout G-TESTPAYOUT1,,,76.90,,,,
+,,Adjustments - Airbnb payout G-TESTPAYOUT1,,,-95.00,,,,
+,,Deposit - Airbnb payout G-TESTPAYOUT1,,,2581.58,,,,
+"Airbnb payout G-TESTPAYOUT2 (2025-12-05, BI-20251205-1)",05 Dec 2025,Gross sales - Airbnb payout G-TESTPAYOUT2,,,-196.86,,,,
+,,Fees - Airbnb payout G-TESTPAYOUT2,,,5.91,,,,
+,,Deposit - Airbnb payout G-TESTPAYOUT2,,,190.95,,,,

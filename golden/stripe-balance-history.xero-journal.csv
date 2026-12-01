@@ -1,0 +1,11 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"Stripe payout po_9Z0TestPayout0001 (2025-06-24, BI-20250624-1)",24 Jun 2025,Gross sales - Stripe payout po_9Z0TestPayout0001,,,-57.50,,,,
+,,Fees - Stripe payout po_9Z0TestPayout0001,,,2.14,,,,
+,,Deposit - Stripe payout po_9Z0TestPayout0001,,,55.36,,,,
+"Stripe activity not yet paid out (2025-06-30, BI-20250630-1)",30 Jun 2025,Gross sales - Stripe activity not yet paid out,,,-12.00,,,,
+,,Fees - Stripe activity not yet paid out,,,0.65,,,,
+,,Kept in Stripe balance - Stripe activity not yet paid out,,,11.35,,,,
+"Stripe payout po_9Z0TestPayout0002 (2025-07-02, BI-20250702-1)",02 Jul 2025,Gross sales - Stripe payout po_9Z0TestPayout0002,,,-1601.79,,,,
+,,Refunds - Stripe payout po_9Z0TestPayout0002,,,50.00,,,,
+,,Fees - Stripe payout po_9Z0TestPayout0002,,,62.66,,,,
+,,Deposit - Stripe payout po_9Z0TestPayout0002,,,1489.13,,,,

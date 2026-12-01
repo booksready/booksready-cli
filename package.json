@@ -1,0 +1,57 @@
+{
+  "name": "booksready",
+  "version": "0.1.0",
+  "description": "Convert bank, Venmo, PayPal, Stripe, Square, Shopify and other CSV exports to QuickBooks (.qbo), Quicken (.qfx), OFX and Xero import files.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "BooksReady <hello@booksready.org>",
+  "license": "MIT",
+  "homepage": "https://booksready.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/booksready/booksready-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/booksready/booksready-cli/issues"
+  },
+  "bin": {
+    "booksready": "bin/booksready.js"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "bin/",
+    "API.md",
+    "OPTIONS.md",
+    "FORMATS.md",
+    "NOTICES.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "csv",
+    "qbo",
+    "qfx",
+    "ofx",
+    "quickbooks",
+    "quicken",
+    "xero",
+    "bank-statement",
+    "converter",
+    "venmo",
+    "paypal",
+    "stripe",
+    "square",
+    "shopify",
+    "mt940",
+    "camt053"
+  ]
+}

@@ -1,0 +1,6 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"PayPal activity 2025-01 (2025-01-31, BI-20250131-1)",31 Jan 2025,Gross sales - PayPal activity 2025-01,,,-1227.95,,,,
+,,Fees - PayPal activity 2025-01,,,35.96,,,,
+,,Kept in PayPal balance - PayPal activity 2025-01,,,1191.99,,,,
+"PayPal activity 2025-02 (2025-02-28, BI-20250228-1)",28 Feb 2025,Transfer from PayPal to bank - PayPal activity 2025-02,,,1000.00,,,,
+,,Transfer from PayPal to bank - PayPal activity 2025-02,,,-1000.00,,,,

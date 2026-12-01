@@ -1,0 +1,9 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1,TrackingName2,TrackingOption2
+"Cash App activity 2026-01 (2026-01-31, BI-20260131-1)",31 Jan 2026,Gross sales - Cash App activity 2026-01,,,-1250.00,,,,
+,,Adjustments - Cash App activity 2026-01,,,-4.80,,,,
+,,Payments sent - Cash App activity 2026-01,,,5.00,,,,
+,,Transfer from Cash App to bank - Cash App activity 2026-01,,,150.00,,,,
+,,Transfer from Cash App to bank - Cash App activity 2026-01,,,-150.00,,,,
+,,Funded by card or other source into Cash App - Cash App activity 2026-01,,,200.00,,,,
+,,Funded by card or other source into Cash App - Cash App activity 2026-01,,,-200.00,,,,
+,,Kept in Cash App balance - Cash App activity 2026-01,,,1249.80,,,,
