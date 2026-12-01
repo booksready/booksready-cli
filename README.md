@@ -36,7 +36,15 @@ Prefer a browser? https://booksready.org runs the same converter in the page, wi
 
 Node 20 or newer. No other dependencies.
 
-Download the latest release from https://github.com/booksready/booksready-cli/releases and unpack it, or clone the repository:
+Download version 0.1.0 and unpack it:
+
+```
+curl -L -o booksready-cli-0.1.0.tar.gz https://github.com/booksready/booksready-cli/archive/refs/tags/v0.1.0.tar.gz
+tar -xzf booksready-cli-0.1.0.tar.gz
+cd booksready-cli-0.1.0
+```
+
+Or clone the repository:
 
 ```
 git clone https://github.com/booksready/booksready-cli.git
